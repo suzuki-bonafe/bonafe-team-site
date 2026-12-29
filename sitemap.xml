@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- トップページ -->
+  <url>
+    <loc>https://suzuki-bonafe.github.io/bonafe-team-site/</loc>
+  </url>
 
-<url>
-<loc>https://suzuki-bonafe.github.io/bonafe-team-site/</loc>
-</url>
+  <!-- 初めての方へ -->
+  <url>
+    <loc>https://suzuki-bonafe.github.io/bonafe-team-site/first.html</loc>
+  </url>
 
 </urlset>
