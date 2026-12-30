@@ -250,6 +250,104 @@ footer{
     margin:0;
     padding-left:20px;
 }
+/* ==================================
+   2027年 新年のご挨拶
+================================== */
+.newyear-2027 {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 25px 20px;
+    background: #fffdf5;
+    border: 2px solid #d4af37;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+.newyear-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.newyear-image {
+    width: 150px;
+    height: auto;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+.newyear-message {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+.newyear-message h2 {
+    color: #2e7d32;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.newyear-message p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 12px 0;
+}
+.newyear-sign {
+    margin-top: 22px !important;
+    text-align: right;
+    font-weight: bold;
+}
+/* タブレット */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    .newyear-image {
+        width: 110px;
+    }
+    .newyear-layout {
+        gap: 15px;
+    }
+    .newyear-message h2 {
+        font-size: 24px;
+    }
+}
+/* スマートフォン */
+@media screen and (max-width: 768px) {
+    .newyear-2027 {
+        margin: 15px 10px;
+        padding: 18px 12px;
+    }
+    .newyear-layout {
+        display: grid;
+        grid-template-columns: 65px minmax(0, 1fr) 65px;
+        gap: 8px;
+        align-items: start;
+    }
+    .newyear-image {
+        width: 100%;
+        max-width: 65px;
+        height: auto;
+    }
+    .newyear-message {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+    .newyear-image:first-child {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    .newyear-image:last-child {
+        grid-column: 3;
+        grid-row: 1;
+    }
+    .newyear-message h2 {
+        font-size: 22px;
+        margin: 10px 0 15px;
+    }
+    .newyear-message p {
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: left;
+    }
+    .newyear-sign {
+        text-align: right !important;
+    }
+}
 </style>
 </head>
 <body>
@@ -274,6 +372,40 @@ footer{
     class="hero-image">
 </div>
 </header>
+<!-- 2027年 新年のご挨拶 -->
+<section class="newyear-2027">
+    <div class="newyear-layout">
+        <!-- 左側：門松 -->
+        <img src="kadomatu.jpeg"
+             alt="新年を祝う門松"
+             class="newyear-image">
+        <!-- 中央：新年のご挨拶 -->
+        <div class="newyear-message">
+            <h2>謹賀新年 2027年</h2>
+            <p>
+                新年あけましておめでとうございます。
+            </p>
+            <p>
+                ボナフェの会は、本年も仲間とのつながりを大切にしながら、
+                ギャンブル依存症からの回復を目指すご本人とご家族が、
+                共に支え合い、希望を持って歩んでいける場を
+                育んでまいります。
+            </p>
+            <p>
+                皆さまにとって、穏やかで実り多い一年となりますよう
+                心よりお祈り申し上げます。
+            </p>
+            <p class="newyear-sign">
+                2027年 元旦<br>
+                ボナフェの会
+            </p>
+        </div>
+        <!-- 右側：干支の羊 -->
+        <img src="hituji.jpeg"
+             alt="2027年の干支・未（ひつじ）"
+             class="newyear-image">
+    </div>
+</section>
 <nav>
     <a href="#top">トップ</a>
   　<a href="first.html">初めての方へ</a>
